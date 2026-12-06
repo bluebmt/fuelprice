@@ -24,7 +24,7 @@ jobs:
           node-version: '20'
 
       - name: Fetch Petrolimex prices
-        run: node scripts/fetch-petrolimex.mjs
+        run: node scripts/fetch-fuel.mjs
 
       - name: Commit and push if changed
         run: |
