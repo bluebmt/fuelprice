@@ -1,0 +1,39 @@
+name: Update Fuel Prices
+
+on:
+  schedule:
+    # 15:10 và 15:30 giờ VN (UTC+7 -> 08:10, 08:30 UTC) mỗi thứ Năm
+    - cron: '10,30 8 * * 4'
+    # Quét dự phòng mỗi 6 giờ
+    - cron: '0 */6 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: Fetch Petrolimex prices
+        run: node scripts/fetch-petrolimex.mjs
+
+      - name: Commit and push if changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add docs/fuel-prices.json
+          if git diff --cached --quiet; then
+            echo "No price changes."
+          else
+            git commit -m "chore: update fuel prices $(date -u +'%Y-%m-%d %H:%M UTC')"
+            git push
+          fi
