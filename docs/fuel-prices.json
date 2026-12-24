@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T07:52:21.056Z",
+  "updatedAt": "2026-12-24T07:57:38.967Z",
   "source": "Petrolimex",
   "prices": [
     {
@@ -7,8 +7,8 @@
       "name": "DO 0,05S-II",
       "shortName": "Dầu DO 0.05S",
       "category": "diesel",
-      "zone1": 22180,
-      "zone2": 22620,
+      "zone1": 22350,
+      "zone2": 22790,
       "unit": "₫/L",
       "description": "Dầu Diesel tiêu chuẩn cho SUV & Bán tải",
       "badge": "Phổ biến"
@@ -18,8 +18,8 @@
       "name": "DO 0,001S-V",
       "shortName": "Dầu DO 0.001S",
       "category": "diesel",
-      "zone1": 24280,
-      "zone2": 24760,
+      "zone1": 24450,
+      "zone2": 24930,
       "unit": "₫/L",
       "description": "Dầu Diesel sạch cao cấp chuẩn Euro 5"
     },
@@ -28,8 +28,8 @@
       "name": "Xăng E5 RON 92-II",
       "shortName": "E5 RON 92",
       "category": "petrol",
-      "zone1": 17340,
-      "zone2": 17680,
+      "zone1": 17900,
+      "zone2": 18250,
       "unit": "₫/L",
       "description": "Xăng sinh học pha 5% Ethanol"
     },
@@ -38,8 +38,8 @@
       "name": "Xăng E10 RON 95-III",
       "shortName": "RON 95-III",
       "category": "petrol",
-      "zone1": 18040,
-      "zone2": 18400,
+      "zone1": 18630,
+      "zone2": 19000,
       "unit": "₫/L",
       "description": "Xăng tiêu chuẩn phổ biến nhất tại Việt Nam",
       "badge": "Phổ biến"
@@ -49,8 +49,8 @@
       "name": "Xăng E10 RON 95-V",
       "shortName": "RON 95-V",
       "category": "petrol",
-      "zone1": 20340,
-      "zone2": 20740,
+      "zone1": 20930,
+      "zone2": 21340,
       "unit": "₫/L",
       "description": "Xăng cao cấp đạt chuẩn khí thải Euro 5",
       "badge": "Cao cấp"
