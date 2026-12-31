@@ -1,59 +1,59 @@
 {
-  "updatedAt": "2026-12-31T08:00:10.112Z",
+  "updatedAt": "2026-12-31T17:00:13.49Z",
   "source": "Petrolimex",
   "prices": [
-    {
-      "id": "do-005s",
-      "name": "DO 0,05S-II",
-      "shortName": "Dầu DO 0.05S",
-      "category": "diesel",
-      "zone1": 21510,
-      "zone2": 21940,
-      "unit": "₫/L",
-      "description": "Dầu Diesel tiêu chuẩn cho SUV & Bán tải",
-      "badge": "Phổ biến"
-    },
     {
       "id": "do-0001s",
       "name": "DO 0,001S-V",
       "shortName": "Dầu DO 0.001S",
       "category": "diesel",
-      "zone1": 23610,
-      "zone2": 24080,
+      "zone1": 25760,
+      "zone2": 26270,
       "unit": "₫/L",
       "description": "Dầu Diesel sạch cao cấp chuẩn Euro 5"
-    },
-    {
-      "id": "e5-92",
-      "name": "Xăng E5 RON 92-II",
-      "shortName": "E5 RON 92",
-      "category": "petrol",
-      "zone1": 18140,
-      "zone2": 18500,
-      "unit": "₫/L",
-      "description": "Xăng sinh học pha 5% Ethanol"
-    },
-    {
-      "id": "ron95-3",
-      "name": "Xăng E10 RON 95-III",
-      "shortName": "RON 95-III",
-      "category": "petrol",
-      "zone1": 18900,
-      "zone2": 19270,
-      "unit": "₫/L",
-      "description": "Xăng tiêu chuẩn phổ biến nhất tại Việt Nam",
-      "badge": "Phổ biến"
     },
     {
       "id": "ron95-5",
       "name": "Xăng E10 RON 95-V",
       "shortName": "RON 95-V",
       "category": "petrol",
-      "zone1": 21200,
-      "zone2": 21620,
+      "zone1": 23090,
+      "zone2": 23550,
       "unit": "₫/L",
       "description": "Xăng cao cấp đạt chuẩn khí thải Euro 5",
       "badge": "Cao cấp"
+    },
+    {
+      "id": "ron95-3",
+      "name": "Xăng E10 RON 95-III",
+      "shortName": "RON 95-III",
+      "category": "petrol",
+      "zone1": 20790,
+      "zone2": 21200,
+      "unit": "₫/L",
+      "description": "Xăng tiêu chuẩn phổ biến nhất tại Việt Nam",
+      "badge": "Phổ biến"
+    },
+    {
+      "id": "e5-92",
+      "name": "Xăng E5 RON 92-II",
+      "shortName": "E5 RON 92",
+      "category": "petrol",
+      "zone1": 19950,
+      "zone2": 20340,
+      "unit": "₫/L",
+      "description": "Xăng sinh học pha 5% Ethanol"
+    },
+    {
+      "id": "do-005s",
+      "name": "DO 0,05S-II",
+      "shortName": "Dầu DO 0.05S",
+      "category": "diesel",
+      "zone1": 23660,
+      "zone2": 24130,
+      "unit": "₫/L",
+      "description": "Dầu Diesel tiêu chuẩn cho SUV & Bán tải",
+      "badge": "Phổ biến"
     }
   ]
 }
